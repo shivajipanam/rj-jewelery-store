@@ -1,0 +1,369 @@
+/* ============================
+   RameshGems — Brand Styles
+   ============================ */
+
+:root {
+  --gold: #b8902a;
+  --gold-light: #d4af61;
+  --gold-dark: #8a6a1a;
+  --cream: #faf8f3;
+  --text-dark: #1a1a1a;
+  --text-mid: #555;
+  --text-light: #999;
+  --border: #e8e0d0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-dark);
+  background: #fff;
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4 {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+}
+
+/* ---- Header ---- */
+.rg-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+}
+
+.rg-logo img { height: 42px; }
+
+.rg-nav { display: flex; gap: 2rem; list-style: none; margin: 0; padding: 0; }
+.rg-nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+.rg-nav a:hover, .rg-nav a.active { color: var(--gold); }
+
+.rg-header-actions { display: flex; align-items: center; gap: 1.2rem; }
+.rg-cart-btn {
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  padding: 4px;
+  transition: color 0.2s;
+}
+.rg-cart-btn:hover { color: var(--gold); }
+.rg-cart-badge {
+  position: absolute;
+  top: -4px; right: -6px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---- Hero ---- */
+.rg-hero {
+  background: var(--cream);
+  padding: 100px 2rem;
+  text-align: center;
+}
+.rg-hero h1 {
+  font-size: 3.2rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+.rg-hero h1 span { color: var(--gold); }
+.rg-hero p {
+  color: var(--text-mid);
+  font-size: 1.1rem;
+  max-width: 520px;
+  margin: 0 auto 2rem;
+}
+
+/* ---- Buttons ---- */
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-gold:hover { background: var(--gold-dark); color: #fff; }
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+  padding: 10px 28px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-outline-gold:hover { background: var(--gold); color: #fff; }
+
+/* ---- Category filter ---- */
+.rg-category-filter {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+.rg-cat-btn {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  color: var(--text-mid);
+  padding: 8px 22px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.rg-cat-btn:hover, .rg-cat-btn.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #fff;
+}
+
+/* ---- Product Card ---- */
+.rg-product-card {
+  border: 1px solid var(--border);
+  background: #fff;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.rg-product-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transform: translateY(-3px);
+}
+.rg-product-img-wrap {
+  position: relative;
+  background: var(--cream);
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.rg-product-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.rg-product-card:hover .rg-product-img-wrap img { transform: scale(1.05); }
+.rg-badge {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+}
+.rg-badge.sale { background: #c0392b; }
+.rg-product-body { padding: 16px; }
+.rg-product-name {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+  text-decoration: none;
+  display: block;
+}
+.rg-product-name:hover { color: var(--gold); }
+.rg-product-price { display: flex; align-items: center; gap: 8px; }
+.rg-price-current { font-weight: 700; color: var(--gold-dark); font-size: 1rem; }
+.rg-price-original { color: var(--text-light); text-decoration: line-through; font-size: 0.85rem; }
+
+/* ---- Section ---- */
+.rg-section { padding: 70px 2rem; }
+.rg-section-title {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.rg-section-title h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+.rg-section-title p { color: var(--text-mid); font-size: 0.95rem; }
+.rg-section-title .gold-line {
+  width: 50px; height: 2px;
+  background: var(--gold);
+  margin: 12px auto 0;
+}
+
+/* ---- Product Detail ---- */
+.rg-detail-section { padding: 60px 2rem; }
+.rg-thumb-grid {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.rg-thumb {
+  width: 72px; height: 72px;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.rg-thumb.active { border-color: var(--gold); }
+.rg-main-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--cream);
+}
+.rg-detail-meta { display: flex; flex-direction: column; gap: 6px; margin: 16px 0; }
+.rg-detail-meta span { font-size: 0.9rem; color: var(--text-mid); }
+.rg-detail-meta span strong { color: var(--text-dark); }
+.rg-qty-row { display: flex; align-items: center; gap: 12px; margin: 20px 0; }
+.rg-qty-btn {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  width: 36px; height: 36px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s;
+}
+.rg-qty-btn:hover { background: var(--gold); color: #fff; border-color: var(--gold); }
+.rg-qty-val { font-size: 1.1rem; font-weight: 600; min-width: 30px; text-align: center; }
+
+/* ---- Cart ---- */
+.rg-cart-section { padding: 60px 2rem; }
+.rg-cart-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.rg-cart-item img { width: 80px; height: 80px; object-fit: cover; background: var(--cream); }
+.rg-cart-item-info { flex: 1; }
+.rg-cart-item-name { font-weight: 600; margin-bottom: 4px; }
+.rg-cart-item-price { color: var(--gold-dark); font-weight: 700; }
+.rg-remove-btn {
+  background: none; border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+.rg-remove-btn:hover { color: #c0392b; }
+.rg-cart-summary {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  padding: 24px;
+}
+.rg-cart-summary h5 { font-family: 'Raleway', sans-serif; margin-bottom: 16px; }
+.rg-summary-row {
+  display: flex; justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+.rg-summary-total {
+  display: flex; justify-content: space-between;
+  padding: 12px 0 0;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--gold-dark);
+}
+
+/* ---- Toast ---- */
+.rg-toast {
+  position: fixed;
+  bottom: 30px; right: 30px;
+  background: #1a1a1a;
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 0.9rem;
+  border-left: 4px solid var(--gold);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  z-index: 9999;
+  animation: slideIn 0.3s ease;
+}
+@keyframes slideIn {
+  from { transform: translateX(60px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* ---- Footer ---- */
+.rg-footer {
+  background: #111;
+  color: #aaa;
+  padding: 50px 2rem 30px;
+  margin-top: 60px;
+}
+.rg-footer h5 {
+  color: #fff;
+  font-family: 'Raleway', sans-serif;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.rg-footer a { color: #aaa; text-decoration: none; font-size: 0.85rem; }
+.rg-footer a:hover { color: var(--gold-light); }
+.rg-footer-bottom {
+  border-top: 1px solid #2a2a2a;
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #555;
+}
+.rg-footer-logo img { height: 36px; margin-bottom: 16px; filter: brightness(0) invert(1); }
+
+/* ---- Empty state ---- */
+.rg-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-light);
+}
+.rg-empty h4 { color: var(--text-mid); margin-bottom: 8px; }
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .rg-nav { display: none; }
+  .rg-hero h1 { font-size: 2rem; }
+  .rg-section { padding: 50px 1rem; }
+  .rg-cart-item img { width: 60px; height: 60px; }
+}
